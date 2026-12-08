@@ -8,7 +8,7 @@ Please note: These instructions are periodically revised and updated from the or
 
 1. The brain flatmap visualization tools require a Google Account and a modern web browser (Google Chrome recommended). If you do not already have a Google Account, visit the following link to create one: [https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp).
 
-2. Files required to run the flatmap tools are stored as a repository on GitHub (a popular website for open-source software development). A GitHub account is not required to access the files, which are available at: [https://github.com/duckworthchloe/brainflatmapvisualizationtool](https://github.com/duckworthchloe/brainflatmapvisualizationtool). Select the green **Code** button and then select **Download ZIP**.
+2. Files required to run the flatmap tools are stored as a repository on GitHub (a popular website for open-source software development). A GitHub account is not required to access the files, which are available at: [https://github.com/JHCodex/brainflatmapvisualizationtool](https://github.com/JHCodex/brainflatmapvisualizationtool). Select the green **Code** button and then select **Download ZIP**.
 
    If you have not used the flatmap tools recently, first back up any input spreadsheets containing data that you wish to retain. Rename, move, or archive any older version of the `brainflatmapvisualizationtool-main` folder in Google Drive, and then download the current version from GitHub. Do not delete an input spreadsheet until you have preserved any data that you wish to retain.
 
@@ -86,6 +86,13 @@ The September 2026 notebook update was tested in Google Colaboratory with:
 - PyPDF2 3.0.1
 
 The notebooks install these tested package versions automatically. Additional packages supplied by the Google Colaboratory runtime are not forcibly reinstalled.
+
+## Credits and citation
+
+Original code by Chloe Duckworth; maintained by Joel D. Hahn.
+
+If you use these tools, please cite:
+Hahn JD, Duckworth C (2023) A brain flatmap data visualization tool for mouse, rat, and human. *Journal of Comparative Neurology*. https://doi.org/10.1002/cne.25478
 
 ## Project contact
 
